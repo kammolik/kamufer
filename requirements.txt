@@ -1,0 +1,4 @@
+pyperclip
+pynput
+PyQt5
+pyinstaller
